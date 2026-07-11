@@ -1,0 +1,36 @@
+name: uber_analytics
+description: App de análise de corridas e lucratividade para motoristas de app.
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+
+  # Persistência local (SQLite puro, sem codegen — mais simples pro MVP)
+  sqflite: ^2.3.3
+  path: ^1.9.0
+
+  # Configurações simples do usuário (preço do combustível, metas, limites)
+  shared_preferences: ^2.2.3
+
+  # Gráficos dos relatórios (Fase 3, já deixado pronto)
+  fl_chart: ^0.68.0
+
+  # Formatação de moeda/data
+  intl: ^0.19.0
+
+  # Gerenciamento de estado simples
+  provider: ^6.1.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
